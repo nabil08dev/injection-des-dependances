@@ -1,7 +1,8 @@
 package DOA;
 
-public class DAOImpl implements IDOA{
-
+import org.springframework.stereotype.Component;
+@Component("d")
+public class    DAOImpl implements IDOA{
     @Override
     public double getData() {
         System.out.println("version base de donnee");

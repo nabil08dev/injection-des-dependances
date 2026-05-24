@@ -1,9 +1,12 @@
 package METIER;
 
 import DOA.IDOA;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
 
+@Component("metier")
 public class METIERImpl implements METIER {
-
+    @Autowired
     private IDOA doa;
     public METIERImpl(IDOA doa) {
         this.doa = doa;
